@@ -1,0 +1,2161 @@
+
+/* GENERAL SETTINGS */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Great+Vibes&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f1ed;
+    color: #3b1c20;
+}
+/* HOME HERO BACKGROUND */
+.index-header {
+    height: 460px;
+    width: 100%;
+    background-image: url("https://i.pinimg.com/736x/fb/72/b6/fb72b62741e586998a90d5ec8a9e3564.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 25px;
+    color: #fff3df;
+}
+
+/* WEBSITE TITLE */
+.index-header h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    color: #E8C887;
+    text-shadow: 2px 2px 8px #240b0b;
+}
+
+.index-header p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 35px;
+    color: #E8C887;
+    text-shadow: 1px 1px 6px #240b0b;
+}
+
+.index-header nav a {
+    font-family: 'Bodoni Moda', serif;
+    color: #E8C887;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+    text-shadow: 1px 1px 5px #240b0b;
+}
+
+.index-header nav a:hover {
+    color: #FFF0C9;
+}
+/* MAIN CONTENT */
+main {
+    padding: 55px 7%;
+}
+
+main section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #592b32;
+}
+
+/* CATEGORY CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    display: block;
+    background-color: #fffaf6;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #49272b;
+    box-shadow: 0 4px 15px rgba(60, 20, 25, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(60, 20, 25, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin: 20px 20px 10px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 20px 22px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #35191e;
+    color: #fff3df;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+    .index-header {
+        height: 420px;
+    }
+
+    .index-header h1 {
+        font-size: 40px;
+    }
+
+    .index-header nav {
+        gap: 15px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* LIFESTYLE HEADER */
+
+.lifestyle-header {
+    height: 460px;
+    width: 100%;
+    background-color: #063B24;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 25px;
+    color: #E8C887;
+}
+
+.lifestyle-header h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    color: #E8C887;
+}
+
+.lifestyle-header p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #E8C887;
+}
+/* FITNESS & WELLNESS SECTION */
+
+.fitness-wellness-section {
+    padding: 35px 0;
+}
+
+.wellness-intro {
+    text-align: center;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+.wellness-row {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+
+    background-color: #fffaf6;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.wellness-content h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 27px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.wellness-content h4 {
+    font-size: 18px;
+    color: #35634a;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.wellness-content p,
+.wellness-content li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #493d38;
+}
+
+.wellness-content ul {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.wellness-row img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .wellness-row {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .wellness-row img {
+        height: 280px;
+    }
+}
+/* HEALTHY RECIPES SECTION */
+
+.recipes-section {
+    padding: 35px 0;
+}
+
+.recipes-intro {
+    text-align: center;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+.recipe-row {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+
+    background-color: #fffaf6;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.recipe-content h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 27px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.recipe-content h4 {
+    font-size: 18px;
+    color: #35634a;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.recipe-content p,
+.recipe-content li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #493d38;
+}
+
+.recipe-content ul,
+.recipe-content ol {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.recipe-row img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .recipe-row {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .recipe-row img {
+        height: 280px;
+    }
+}
+/* LANGUAGE LEARNING */
+
+.language-intro,
+.language-resources,
+.language-media {
+    background-color: #fffaf6;
+    padding: 35px;
+    margin: 35px 0;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.language-intro h4,
+.language-resources h4,
+.language-media h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.language-intro p,
+.language-resources p,
+.language-media p,
+.language-intro li,
+.language-resources li,
+.language-media li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #493d38;
+}
+
+.language-intro ol,
+.language-resources ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+.language-intro li,
+.language-resources li {
+    margin-bottom: 12px;
+}
+
+.language-resources a {
+    color: #286344;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.language-resources a:hover {
+    text-decoration: underline;
+}
+
+/* MEDIA ROWS */
+
+.language-media-row {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 35px;
+
+    background-color: #f8f3ed;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.language-media-content h5,
+.language-podcast h5 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 23px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.language-media-row iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 10px;
+}
+
+/* SPANISH PODCAST */
+
+.language-podcast {
+    background-color: #f8f3ed;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.language-podcast iframe {
+    display: block;
+    width: 100%;
+    height: 352px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .language-intro,
+    .language-resources,
+    .language-media {
+        padding: 22px;
+    }
+
+    .language-media-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 18px;
+    }
+
+    .language-podcast {
+        padding: 18px;
+    }
+}
+/* IDEAS & MOTIVATION */
+
+.ideas-motivation-section {
+    padding: 35px 0;
+}
+
+.ideas-motivation-section > h3 {
+    text-align: center;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    color: #164b32;
+    margin-bottom: 35px;
+}
+
+/* TEDx */
+
+.ideas-tedx {
+    background-color: #fffaf6;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.ideas-tedx h4,
+.ideas-growth h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.ideas-tedx p,
+.ideas-growth p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #493d38;
+}
+
+.ideas-tedx img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    margin: 25px auto 15px;
+}
+
+.tedx-link {
+    margin-top: 15px;
+}
+
+.ideas-motivation-section a {
+    color: #35634a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.ideas-motivation-section a:hover {
+    color: #9a7044;
+    text-decoration: underline;
+}
+
+/* SMALL STEPS, BIG CHANGES */
+
+.ideas-growth {
+    background-color: #fffaf6;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.ideas-growth h4:not(:first-child) {
+    margin-top: 30px;
+}
+
+/* SPOTIFY PODCAST */
+
+.ideas-podcast {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.ideas-podcast iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .ideas-tedx,
+    .ideas-growth {
+        padding: 22px;
+    }
+
+    .ideas-tedx img {
+        height: 230px;
+    }
+}
+
+/* HOBBIES & EVERYDAY LIFE */
+
+.hobbies-section {
+    padding: 35px 0;
+}
+
+.hobbies-section > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    color: #164b32;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.hobbies-intro {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 45px;
+}
+
+.hobby-row {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+    background-color: #fffaf6;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+}
+
+.hobby-content h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 27px;
+    color: #164b32;
+    margin-bottom: 15px;
+}
+
+.hobby-content h4 {
+    font-size: 18px;
+    color: #35634a;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+.hobby-content h5 {
+    font-size: 16px;
+    color: #493d38;
+    margin: 12px 0;
+}
+
+.hobby-content p,
+.hobby-content li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #493d38;
+}
+
+.hobby-content ul {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.hobby-images {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.hobby-images img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+    .hobby-row {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .hobby-images img {
+        height: 280px;
+    }
+}
+/* BEAUTY HEADER */
+
+.beauty-header {
+    height: 460px;
+    width: 100%;
+    background-color: #F2D6DF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    color: #542536;
+}
+
+.beauty-header h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    color: #542536;
+}
+
+.beauty-header p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #542536;
+}
+
+.beauty-header nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.beauty-header nav a {
+    font-family: 'Bodoni Moda', serif;
+    color: #542536;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.beauty-header nav a:hover {
+    color: #9A6478;
+}
+/* BEAUTY TIPS CONTENT */
+
+#beauty-tips {
+    padding: 35px 0;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.beauty-card {
+    background-color: #fffaf6;
+    padding: 35px;
+    margin: 0 20px 40px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 55, 35, 0.10);
+    text-align: center;
+}
+
+.beauty-card img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    margin: 0 auto 25px;
+}
+
+.beauty-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.beauty-content h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 28px;
+    color: #542536;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.beauty-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #493d38;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.beauty-content ul,
+.beauty-content ol {
+    padding-left: 25px;
+    margin: 15px auto;
+}
+
+.beauty-content li {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #493d38;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 700px) {
+    .beauty-card {
+        padding: 20px;
+        margin: 0 12px 25px;
+    }
+
+    .beauty-card img {
+        height: 280px;
+    }
+
+    .beauty-content h3 {
+        font-size: 24px;
+    }
+}
+.astrology-header {
+    width: 100%;
+    background-color: #302B50;
+    padding: 55px 25px;
+    text-align: center;
+    color: #E8E3F3;
+}
+
+.astrology-header h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 65px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #E8E3F3;
+    margin-bottom: 15px;
+}
+
+.astrology-header p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    color: #B8AEDC;
+    margin: 0;
+}
+/* YOUR COSMIC JOURNEY - ZODIAC CARDS */
+
+.zodiac-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.zodiac-card {
+    display: block;
+    background-color: #E8E9F5;
+    border: 1px solid #C5C6E5;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #454B78;
+    transition: 0.3s ease;
+}
+
+.zodiac-card h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #454B78;
+}
+
+.zodiac-card p {
+    font-size: 15px;
+    margin: 8px 0;
+    color: #62678F;
+}
+
+.zodiac-card:hover {
+    background-color: #454B78;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(69, 75, 120, 0.2);
+}
+
+.zodiac-card:hover h3,
+.zodiac-card:hover p {
+    color: #FFFFFF;
+}
+
+/* HOROSCOPE SECTIONS */
+
+#horoscope-details {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+#horoscope-details section {
+    background-color: #F0F0F8;
+    border-radius: 15px;
+    padding: 35px;
+    margin-bottom: 30px;
+    scroll-margin-top: 30px;
+}
+
+@media (max-width: 750px) {
+    .zodiac-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .zodiac-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* LOVE COMPATIBILITY SECTION */
+
+#love-compatibility {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#love-compatibility > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    color: #454B78;
+    text-align: center;
+    margin-bottom: 10px;
+}
+/* COMPATIBILITY RATING BARS */
+
+#love-compatibility .rating-list {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+#love-compatibility .rating-item {
+    width: 100%;
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+#love-compatibility .rating-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+    color: #454B78;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#love-compatibility .rating-track {
+    display: block;
+    width: 100%;
+    height: 12px;
+    background-color: #D8D8E3;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#love-compatibility .rating-fill {
+    display: block;
+    height: 12px;
+    background-color: #B18A4B;
+    border-radius: 20px;
+}
+/* WHY THEY WORK SO WELL TOGETHER */
+
+#love-compatibility .compatibility-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1000px;
+    margin: 30px auto 45px;
+}
+
+#love-compatibility .feature {
+    background-color: #FFFFFF;
+    border: 1px solid #D4D5EA;
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(69, 75, 120, 0.10);
+}
+
+#love-compatibility .feature h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 19px;
+    color: #454B78;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+#love-compatibility .feature p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555574;
+    text-align: center;
+    margin: 0;
+}
+
+@media (max-width: 750px) {
+    #love-compatibility .compatibility-features {
+        grid-template-columns: 1fr;
+    }
+}
+/* POTENTIAL CHALLENGES */
+
+#love-compatibility .compatibility-card > h3:nth-of-type(3) {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    color: #454B78;
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+#love-compatibility .compatibility-card ul {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    padding: 25px 35px;
+    background-color: #E5E5F2;
+    border: 1px solid #D4D5EA;
+    border-radius: 15px;
+    list-style-position: inside;
+    text-align: center;
+    line-height: 2;
+    color: #555574;
+}
+
+#love-compatibility .compatibility-card li {
+    margin-bottom: 10px;
+}
+
+/* RELATIONSHIP ADVICE */
+
+#love-compatibility .compatibility-card > h3:nth-of-type(4) {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    color: #454B78;
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+#love-compatibility .compatibility-card > p:last-child {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    padding: 25px 30px;
+    background-color: #E5E5F2;
+    border: 1px solid #D4D5EA;
+    border-radius: 15px;
+    color: #555574;
+    line-height: 1.9;
+    text-align: center;
+}
+/* LOVE COMPATIBILITY SECTION */
+
+#love-compatibility {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#love-compatibility > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    color: #454B78;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#love-compatibility > h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #8589B8;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#love-compatibility > p {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    color: #555574;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* COMPATIBILITY CARDS */
+
+#love-compatibility .compatibility-card {
+    background-color: #F0F0F8;
+    border: 1px solid #D4D5EA;
+    border-radius: 20px;
+    padding: 0 30px 35px;
+    margin: 45px auto;
+    box-shadow: 0 5px 18px rgba(69, 75, 120, 0.10);
+    text-align: center;
+    overflow: hidden;
+}
+
+#love-compatibility .compatibility-card > h2:first-child {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    color: #E5E5F5;
+    background-color: #454B78;
+    padding: 28px 15px;
+    margin: 0 -30px 25px;
+    text-align: center;
+}
+
+#love-compatibility .compatibility-card > h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 24px;
+    color: #454B78;
+    text-align: center;
+    margin: 35px 0 20px;
+}
+
+/* OVERALL COMPATIBILITY SCORE */
+
+#love-compatibility .compatibility-card > h3:nth-of-type(1) {
+    font-size: 29px;
+    color: #B18A4B;
+    margin: 20px 0;
+}
+
+/* INTRODUCTION */
+
+#love-compatibility .compatibility-card > p {
+    max-width: 850px;
+    margin: 15px auto;
+    color: #555574;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* RATING BARS */
+
+#love-compatibility .rating-list {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+#love-compatibility .rating-item {
+    width: 100%;
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+#love-compatibility .rating-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+    color: #454B78;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#love-compatibility .rating-track {
+    display: block;
+    width: 100%;
+    height: 12px;
+    background-color: #D8D8E3;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#love-compatibility .rating-fill {
+    display: block;
+    height: 12px;
+    background-color: #B18A4B;
+    border-radius: 20px;
+}
+
+/* WHY THEY WORK SO WELL TOGETHER */
+
+#love-compatibility .compatibility-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1000px;
+    margin: 30px auto 45px;
+}
+
+#love-compatibility .feature {
+    background-color: #FFFFFF;
+    border: 1px solid #D4D5EA;
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(69, 75, 120, 0.10);
+}
+
+#love-compatibility .feature h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 19px;
+    color: #454B78;
+    margin: 0 0 15px;
+    text-align: center;
+}
+
+#love-compatibility .feature p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555574;
+    text-align: center;
+    margin: 0;
+}
+
+/* POTENTIAL CHALLENGES */
+
+#love-compatibility .compatibility-card > h3:nth-of-type(4) {
+    color: #454B78;
+    margin-top: 40px;
+}
+
+#love-compatibility .compatibility-card > ul {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    padding: 25px 35px;
+    background-color: #E5E5F2;
+    border: 1px solid #D4D5EA;
+    border-radius: 15px;
+    list-style-position: inside;
+    text-align: center;
+    line-height: 2;
+    color: #555574;
+}
+
+#love-compatibility .compatibility-card > ul li {
+    margin-bottom: 10px;
+}
+
+/* RELATIONSHIP ADVICE */
+
+#love-compatibility .compatibility-card > h3:nth-of-type(5) {
+    color: #454B78;
+    margin-top: 40px;
+}
+
+#love-compatibility .compatibility-card > p:last-child {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    padding: 25px 30px;
+    background-color: #E5E5F2;
+    border: 1px solid #D4D5EA;
+    border-radius: 15px;
+    color: #555574;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+    #love-compatibility .compatibility-card {
+        padding: 0 18px 25px;
+    }
+
+    #love-compatibility .compatibility-card > h2:first-child {
+        margin-left: -18px;
+        margin-right: -18px;
+        font-size: 24px;
+    }
+
+    #love-compatibility .compatibility-features {
+        grid-template-columns: 1fr;
+    }
+
+    #love-compatibility .rating-list {
+        width: 100%;
+    }
+}
+/* BIRTH CHART GUIDE */
+
+#birth-chart-guide {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* MAIN TITLE */
+
+#birth-chart-guide > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    color: #454B78;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#birth-chart-guide > h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 34px;
+    color: #8589B8;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* INTRODUCTION */
+
+.birth-chart-intro {
+    max-width: 950px;
+    margin: 0 auto 55px;
+    padding: 30px 35px;
+    background-color: #F0F0F8;
+    border: 1px solid #D4D5EA;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(69, 75, 120, 0.08);
+}
+
+.birth-chart-intro p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #555574;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.birth-chart-intro p:last-child {
+    margin-bottom: 0;
+}
+
+/* BIRTH CHART CARDS */
+
+#birth-chart-guide .birth-chart-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 35px;
+
+    background-color: #F0F0F8;
+    border: 1px solid #D4D5EA;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 18px rgba(69, 75, 120, 0.10);
+    text-align: left;
+}
+
+/* TEXT SIDE */
+
+#birth-chart-guide .birth-chart-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+#birth-chart-guide .birth-chart-text h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 27px;
+    color: #454B78;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+#birth-chart-guide .birth-chart-text h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 18px;
+    color: #B18A4B;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+#birth-chart-guide .birth-chart-text p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555574;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* IMAGE SIDE */
+
+#birth-chart-guide .birth-chart-card img {
+    width: 35%;
+    max-width: 330px;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 3px solid #D4D5EA;
+    box-shadow: 0 4px 14px rgba(69, 75, 120, 0.12);
+    flex-shrink: 0;
+}
+
+/* CLOSING SECTION */
+
+#birth-chart-guide .birth-chart-closing {
+    max-width: 950px;
+    margin: 65px auto 30px;
+    padding: 35px 40px;
+
+    background-color: #454B78;
+    border: 1px solid #B18A4B;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 18px rgba(69, 75, 120, 0.15);
+    text-align: center;
+}
+
+#birth-chart-guide .birth-chart-closing h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    color: #E5E5F5;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#birth-chart-guide .birth-chart-closing p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #F0F0F8;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+#birth-chart-guide .birth-chart-closing p:last-child {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    #birth-chart-guide .birth-chart-card {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px;
+    }
+
+    #birth-chart-guide .birth-chart-text {
+        width: 100%;
+    }
+
+    #birth-chart-guide .birth-chart-card img {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+    }
+
+    .birth-chart-intro {
+        padding: 25px 20px;
+    }
+
+    #birth-chart-guide .birth-chart-closing {
+        padding: 30px 22px;
+    }
+
+    #birth-chart-guide > h2 {
+        font-size: 30px;
+    }
+}
+/* ASTROLOGY HERO SECTION */
+
+#astrology-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    width: 100%;
+    min-height: 620px;
+    padding: 80px 8%;
+
+    background: linear-gradient(
+        115deg,
+        #11101D 0%,
+        #201A35 55%,
+        #35245B 100%
+    );
+
+    box-sizing: border-box;
+}
+
+/* LEFT SIDE - TEXT */
+
+.astrology-hero-content {
+    flex: 1;
+    max-width: 650px;
+    text-align: left;
+}
+
+.astrology-hero-content h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 58px;
+    line-height: 1.15;
+    color: #F0EAF7;
+    margin-bottom: 15px;
+}
+
+.astrology-hero-content h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: #B69AE8;
+    margin-bottom: 25px;
+}
+
+.astrology-hero-content p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #D0C9DC;
+    margin-bottom: 18px;
+}
+
+/* BUTTONS */
+
+.astrology-hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.astrology-hero-buttons a {
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.astrology-hero-buttons .hero-button {
+    display: inline-block;
+    padding: 18px 30px;
+    border-radius: 35px;
+    color: #FFFFFF;
+    background: linear-gradient(100deg, #8060E8, #5633A0);
+    box-shadow: 0 5px 20px rgba(128, 96, 232, 0.25);
+}
+
+.astrology-hero-buttons .hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(128, 96, 232, 0.4);
+}
+
+.astrology-hero-buttons .hero-link {
+    color: #E5DDF5;
+}
+
+.astrology-hero-buttons .hero-link:hover {
+    color: #B69AE8;
+}
+
+/* RIGHT SIDE - IMAGE */
+
+.astrology-hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.astrology-hero-image img {
+    width: 100%;
+    max-width: 470px;
+    height: 450px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    #astrology-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 25px;
+        gap: 35px;
+    }
+
+    .astrology-hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .astrology-hero-content h1 {
+        font-size: 40px;
+    }
+
+    .astrology-hero-content h2 {
+        font-size: 34px;
+    }
+
+    .astrology-hero-buttons {
+        justify-content: center;
+    }
+
+    .astrology-hero-image img {
+        max-width: 350px;
+        height: 320px;
+    }
+}
+
+/* ============================= */
+/* COMMUNITY PAGE */
+/* ============================= */
+
+body {
+    background-color: #F5F3FA;
+}
+
+/* HEADER */
+
+body > header {
+    background-color: #454B78;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+body > header h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 34px;
+    color: #E5E5F5;
+    margin: 0;
+}
+
+body > header nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+body > header nav a {
+    color: #F0EFF8;
+    text-decoration: none;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+body > header nav a:hover {
+    color: #C5B3EA;
+}
+
+/* COMMUNITY INTRO */
+
+#community-intro {
+    background: linear-gradient(120deg, #454B78, #70699D);
+    padding: 85px 12%;
+    text-align: center;
+}
+
+#community-intro h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 48px;
+    color: #F0EFF8;
+    margin-bottom: 12px;
+}
+
+#community-intro h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 39px;
+    color: #D5C5F0;
+    margin-bottom: 25px;
+}
+
+#community-intro p {
+    max-width: 850px;
+    margin: auto;
+    color: #E8E5F2;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* ASK QUESTION SECTION */
+
+#ask-question {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 40px 45px;
+    background-color: #FFFFFF;
+    border: 1px solid #DFD9EF;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(69, 75, 120, 0.08);
+}
+
+#ask-question h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    color: #454B78;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+#ask-question > p {
+    color: #77738D;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#ask-question form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#ask-question label {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 17px;
+    font-weight: bold;
+    color: #454B78;
+    margin-top: 10px;
+}
+
+#ask-question input,
+#ask-question select,
+#ask-question textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #D8D2E8;
+    border-radius: 10px;
+    background-color: #FAF9FD;
+    color: #45445B;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#ask-question input:focus,
+#ask-question select:focus,
+#ask-question textarea:focus {
+    border-color: #8980BC;
+    box-shadow: 0 0 0 3px rgba(137, 128, 188, 0.12);
+}
+
+#ask-question textarea {
+    resize: vertical;
+}
+
+#ask-question button {
+    align-self: center;
+    margin-top: 18px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(100deg, #7069A5, #514B83);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#ask-question button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(81, 75, 131, 0.25);
+}
+
+/* RECENT DISCUSSIONS */
+
+#recent-discussions {
+    max-width: 1050px;
+    margin: 75px auto;
+    padding: 20px;
+}
+
+#recent-discussions > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 38px;
+    color: #454B78;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#recent-discussions > p {
+    color: #77738D;
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* DISCUSSION CARDS */
+
+.discussion-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E1DCEE;
+    border-radius: 18px;
+    padding: 30px 35px;
+    margin: 30px 0;
+    box-shadow: 0 4px 15px rgba(69, 75, 120, 0.06);
+    transition: 0.3s ease;
+}
+
+.discussion-card:hover {
+    box-shadow: 0 7px 22px rgba(69, 75, 120, 0.12);
+}
+
+.discussion-card h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 23px;
+    color: #454B78;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.discussion-card > p {
+    color: #68657D;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.discussion-card > p strong {
+    color: #625A91;
+}
+
+.discussion-card > p:last-of-type {
+    color: #887BB2;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+/* REPLIES */
+
+.discussion-replies {
+    margin-top: 25px;
+    padding: 22px;
+    background-color: #F6F4FB;
+    border-radius: 14px;
+}
+
+.discussion-replies > h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 19px;
+    color: #625A91;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.reply {
+    padding: 15px 18px;
+    margin-bottom: 12px;
+    background-color: #FFFFFF;
+    border-left: 3px solid #B6A9D8;
+    border-radius: 8px;
+}
+
+.reply p {
+    color: #68657D;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 7px 0;
+}
+
+.reply p strong {
+    color: #625A91;
+}
+
+.reply p:last-child {
+    color: #9285B8;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* WRITE A REPLY */
+
+.write-reply {
+    margin-top: 22px;
+    padding: 20px;
+    background-color: #EFEDF7;
+    border-radius: 12px;
+}
+
+.write-reply h4 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 18px;
+    color: #514B83;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.write-reply input,
+.write-reply textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border: 1px solid #D8D2E8;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.write-reply input:focus,
+.write-reply textarea:focus {
+    border-color: #8980BC;
+}
+
+.write-reply textarea {
+    resize: vertical;
+}
+
+.write-reply button {
+    padding: 11px 23px;
+    border: none;
+    border-radius: 25px;
+    background-color: #625A91;
+    color: #FFFFFF;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.write-reply button:hover {
+    background-color: #454B78;
+}
+
+/* FOOTER */
+
+body > footer {
+    background-color: #454B78;
+    padding: 45px 20px;
+    text-align: center;
+    color: #E5E5F5;
+}
+
+body > footer h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+body > footer p {
+    color: #D5D1E5;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+body > footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+body > footer nav a {
+    color: #E5E5F5;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+body > footer nav a:hover {
+    color: #C5B3EA;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    body > header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    body > header nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #community-intro {
+        padding: 60px 25px;
+    }
+
+    #community-intro h1 {
+        font-size: 35px;
+    }
+
+    #community-intro h2 {
+        font-size: 32px;
+    }
+
+    #ask-question {
+        margin: 40px 18px;
+        padding: 30px 22px;
+    }
+
+    #recent-discussions {
+        padding: 15px;
+        margin: 45px auto;
+    }
+
+    .discussion-card {
+        padding: 22px 18px;
+    }
+
+    .discussion-card h3 {
+        font-size: 20px;
+    }
+
+    .discussion-replies {
+        padding: 15px;
+    }
+
+    .reply {
+        padding: 13px;
+    }
+}
+/* ============================= */
+/* CONTACT PAGE */
+/* ============================= */
+
+body:has(#contact) {
+    background-color: #F5F3FA;
+}
+
+/* MAIN CONTACT SECTION */
+
+#contact {
+    max-width: 1150px;
+    margin: 70px auto;
+    padding: 30px 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#contact > h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 45px;
+    color: #454B78;
+    margin-bottom: 15px;
+}
+
+#contact > p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #77738D;
+    margin-bottom: 45px;
+}
+
+/* CONTACT CARDS */
+
+#contact-info,
+#contact-form {
+    display: inline-block;
+    vertical-align: top;
+    box-sizing: border-box;
+    width: 46%;
+    min-height: 390px;
+    margin: 0 1%;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border: 1px solid #DFD9EF;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(69, 75, 120, 0.08);
+    text-align: left;
+}
+
+/* CONTACT INFORMATION */
+
+#contact-info h3,
+#contact-form h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 25px;
+    color: #454B78;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+#contact-info p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #68657D;
+    margin: 18px 0;
+}
+
+#contact-info a {
+    color: #7669A5;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+#contact-info a:hover {
+    color: #454B78;
+    text-decoration: underline;
+}
+
+/* CONTACT FORM */
+
+#contact-form form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+#contact-form br {
+    display: none;
+}
+
+#contact-form label {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #514B83;
+    margin: 12px 0 8px;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #D8D2E8;
+    border-radius: 9px;
+    background-color: #FAF9FD;
+    color: #45445B;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    border-color: #8980BC;
+    box-shadow: 0 0 0 3px rgba(137, 128, 188, 0.12);
+}
+
+#contact-form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+#contact-form button {
+    align-self: flex-start;
+    margin-top: 20px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(100deg, #7069A5, #514B83);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(81, 75, 131, 0.25);
+}
+
+/* CONTACT FOOTER */
+
+#contact + footer {
+    background-color: #454B78;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+#contact + footer p {
+    color: #E5E5F5;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    #contact {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    #contact > h2 {
+        font-size: 36px;
+    }
+
+    #contact-info,
+    #contact-form {
+        display: block;
+        width: 100%;
+        min-height: auto;
+        margin: 25px 0;
+        padding: 28px 22px;
+    }
+}
+
